@@ -1,9 +1,4 @@
-<picture>
-  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/header-mobile-dark.svg">
-  <source media="(max-width: 600px)" srcset="assets/header-mobile.svg">
-  <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
-  <img src="assets/header.svg" width="100%" alt="Multi-Purpose Fingerprint Lock. Opens with a registered fingerprint. A group project built for under £100.">
-</picture>
+<picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/header-mobile-dark.svg"><source media="(max-width: 600px)" srcset="assets/header-mobile.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg"><img src="assets/header.svg" width="100%" alt="Multi-Purpose Fingerprint Lock. Opens with a registered fingerprint. A group project built for under £100."></picture>
 
 ## The prototype
 
@@ -12,12 +7,7 @@
 <img src="assets/lock-case.png" width="39%" alt="The case designed in SolidWorks">
 </p>
 
-<picture>
-  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/stats-mobile-dark.svg">
-  <source media="(max-width: 600px)" srcset="assets/stats-mobile.svg">
-  <source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg">
-  <img src="assets/stats.svg" width="100%" alt="Total prototype cost: £72.69. To recognise a fingerprint: About 1 s. Fingerprints it can store: 120. Battery life (target was 12): 4 hours.">
-</picture>
+<picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/stats-mobile-dark.svg"><source media="(max-width: 600px)" srcset="assets/stats-mobile.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg"><img src="assets/stats.svg" width="100%" alt="Total prototype cost: £72.69. To recognise a fingerprint: About 1 s. Fingerprints it can store: 120. Battery life (target was 12): 4 hours."></picture>
 
 ## How it works
 
