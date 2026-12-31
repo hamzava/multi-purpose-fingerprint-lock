@@ -1,51 +1,54 @@
-# Multi-Purpose Fingerprint Lock (Budget-Constrained Group Project)
+<picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/header-mobile-dark.svg">
+  <source media="(max-width: 600px)" srcset="assets/header-mobile.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
+  <img src="assets/header.svg" width="100%" alt="Multi-Purpose Fingerprint Lock. Opens with a registered fingerprint. A group project built for under £100.">
+</picture>
 
-![Fingerprint Lock Prototype](https://i.ibb.co/PGq8Q7Qy/fingerprint-lock.jpg)  
+## The prototype
 
-A prototype access-control system designed to provide **secure, low-cost, and user-friendly** locking solutions for doors, safes, and other objects requiring controlled access.  
-This project was developed under strict **budget (£100)** and **time constraints**, highlighting practical engineering trade-offs and teamwork.
+<p>
+<img src="assets/lock-photo.jpg" width="54%" alt="The finished lock in its white 3D-printed case, with fingerprint sensor and two LEDs">
+<img src="assets/lock-case.png" width="39%" alt="The case designed in SolidWorks">
+</p>
 
----
+<picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/stats-mobile-dark.svg">
+  <source media="(max-width: 600px)" srcset="assets/stats-mobile.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg">
+  <img src="assets/stats.svg" width="100%" alt="Total prototype cost: £72.69. To recognise a fingerprint: About 1 s. Fingerprints it can store: 120. Battery life (target was 12): 4 hours.">
+</picture>
 
-## 📖 Overview
-Unauthorized access remains a persistent problem in both domestic and commercial settings.  
-This project addresses the issue by designing a **fingerprint-based lock** using affordable components, while keeping the solution **multi-purpose and commercially feasible**.  
+## How it works
 
-The prototype demonstrates how biometric authentication can be adapted into a cost-sensitive and scalable design.
+1. The sensor scans a finger and compares it with the registered fingerprints.
+2. If it matches, a relay pulls back the solenoid bolt and the LED turns green.
+3. After three seconds the bolt locks again and the LED turns red.
 
----
+## Design decisions
 
-## 🎯 Objectives
-The project team set out to design a lock that is:
-1. **Cheap** – affordable prototype made under £100.  
-2. **Multi-purpose** – usable for doors, safes, and other lockable objects.  
-3. **Commercially feasible** – potential to scale down costs via wholesale components.  
-4. **Easy to use** – simple enrollment and unlocking process.  
-5. **Secure** – reliable fingerprint authentication.  
+- **One supply for everything.** The solenoid needs 9 V, so we powered the whole system from one 9 V battery instead of adding a second supply.
+- **Wider power tracks.** The PCB was designed in EasyEDA, with thicker tracks where the current is higher.
+- **LEDs beside the sensor.** Users are already looking there, so they see the result straight away.
 
----
+## What we would improve
 
-## 🛠️ Development Process
-1. **Hardware Integration** – Fingerprint sensor and solenoid wired to Arduino via a custom PCB.  
-2. **Software Setup** – Libraries installed for fingerprint module and solenoid lock in Arduino IDE.  
-3. **Programming** – Arduino coded to store fingerprints and trigger solenoid based on authorized access.  
-4. **Testing & Debugging** – Prototype tested repeatedly to ensure consistency and security.  
-5. **Enclosure Design** – Custom case built to house the PCB and lock mechanism, simulating a commercial product.  
+- **Battery life.** We reached about 4 hours against a 12-hour target. The red LED is always on, so switching it off when idle is the first fix.
+- **Rechargeable power.** A lithium-ion battery would replace the 9 V battery.
+- **Case material.** The 3D-printed case may not cope with long periods at high temperature.
 
----
+## Main parts
 
-## 📚 Research & Background
-- **Theory**: Based on biometric authentication — unique physical characteristics (fingerprints) ensure reliable access control.  
-- **Research**: Studied fingerprint recognition algorithms, available sensor types, and related security risks.  
-- **Feasibility**: Compared with market products (~£90–£110 retail). Our prototype cost **£72.69 Total**, with scope for significant cost reduction in mass production (bulk components, no repeated R&D).  
+| Part | Job |
+|---|---|
+| Arduino Nano | Main controller |
+| Fingerprint sensor | Scans and matches fingerprints |
+| Relay and solenoid | Move the bolt |
+| Custom PCB | Connects everything |
+| 3D-printed case | Designed in SolidWorks |
 
----
+## Files
 
-## ⚙️ Hardware Components
-- Arduino (ATmega-based)  
-- Fingerprint Sensor Module  
-- Solenoid Lock  
-- Custom PCB  
-- Power Supply  
-- Enclosure (prototype casing)  
-
+- [Software](Software): one program to register fingerprints, one to run the lock
+- [Hardware](Hardware): schematic, Gerbers and case design
+- [Final report](Final%20Report.pdf): design, testing and results
